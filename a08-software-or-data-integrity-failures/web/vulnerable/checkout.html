@@ -1,0 +1,15 @@
+<!--
+  OWASP Top 10:2025 A08 Software or Data Integrity Failures
+  VULNERABLE, shown on screen. For training only; do not copy into real code.
+  Snippet, not a complete program.
+-->
+
+<script src="/js/modernizr.js"></script>
+<script
+  src="https://cdn.example.com/chat.js"></script>
+
+<form id="payment" action="/pay" method="post">
+  <input name="card" autocomplete="cc-number">
+  <input name="cvc" autocomplete="cc-csc">
+  <button>Pay</button>
+</form>

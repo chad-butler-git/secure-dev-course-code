@@ -1,0 +1,11 @@
+<!--
+  OWASP Top 10:2025 A05 Injection
+  fixed version, shown on screen.
+  Snippet, not a complete program.
+-->
+
+<!-- Escaped: a script shows up as text -->
+<p th:text="${review.body}"></p>
+
+<!-- Unescaped: a script runs -->
+<p th:utext="${review.body}"></p>

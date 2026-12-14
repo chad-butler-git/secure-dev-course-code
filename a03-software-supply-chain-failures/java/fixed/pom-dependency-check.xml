@@ -1,0 +1,11 @@
+<!--
+  OWASP Top 10:2025 A03 Software Supply Chain Failures
+  fixed version, companion language.
+  Java (Maven). Fail the build on known-vulnerable components with OWASP Dependency-Check
+-->
+
+<plugin>
+  <groupId>org.owasp</groupId>
+  <artifactId>dependency-check-maven</artifactId>
+  <configuration><failBuildOnCVSS>7</failBuildOnCVSS></configuration>
+</plugin>
