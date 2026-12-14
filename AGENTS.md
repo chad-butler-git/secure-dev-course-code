@@ -6,7 +6,7 @@ Security rules for AI coding agents, one from each module of the Mission InfoSec
 - Every data access checks the caller owns or may access the object. Never trust IDs from the client.
 - Never disable security defaults (CSRF, CORS limits, auth on admin/debug endpoints) to make something work. Ask first.
 - Do not add, upgrade, or remove dependencies without explicit approval. Always commit lockfiles.
-- Never implement cryptography. Use the approved library; hash passwords with Argon2id or bcrypt.
+- Never implement cryptography. Hash passwords with Argon2id or bcrypt; encrypt with AES-GCM from a standard library.
 - Always use parameterized queries or the ORM. Never build SQL, shell, or LDAP strings from input.
 - Never turn off template escaping (`th:utext`, `dangerouslySetInnerHTML`, `|safe`) without asking first.
 - Before implementing a feature that handles money, accounts, or bulk data, list abuse cases and rate limits.
