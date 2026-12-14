@@ -1,0 +1,26 @@
+# OWASP Top 10:2025 A03 Software Supply Chain Failures
+# fixed version, all languages.
+# Rule 3: let brand-new releases wait a few days before you take them.
+# Snippet, not a complete program.
+
+# .github/dependabot.yml
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    cooldown:
+      default-days: 5
+  - package-ecosystem: "pip"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    cooldown:
+      default-days: 5
+  - package-ecosystem: "gomod"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    cooldown:
+      default-days: 5
