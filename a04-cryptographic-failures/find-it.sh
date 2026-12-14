@@ -7,5 +7,7 @@
 gosec ./...
 # keys and tokens sitting in files
 gitleaks dir .
-# fast hashes: check each hit by hand
-grep -rnE 'sha256|sha1|md5' --include=*.go .
+# fast hashes on passwords: gosec won't flag SHA-256 here.
+# Turn on GitHub code scanning (CodeQL); its
+# go/weak-sensitive-data-hashing check follows the password
+# into the hash.
