@@ -3,9 +3,13 @@
 # commands from "Find it in your code".
 # Run only against code and systems you are allowed to test.
 
-# Script tags with no integrity hash
-grep -rn '<script src=' templates/ \
-  | grep -v integrity
+# Script tags with no integrity hash.
+# awk splits on ">", so each record is a whole tag,
+# even when the tag spans several lines.
+find templates -name '*.html' -exec awk \
+  'BEGIN { RS = ">" }
+   /<script/ && /src=/ && !/integrity/ {
+     print FILENAME }' {} +
 
 # Actions not pinned to a full commit SHA
 grep -rn 'uses:' .github/workflows/ \

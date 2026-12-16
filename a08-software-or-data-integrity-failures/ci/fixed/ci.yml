@@ -1,10 +1,11 @@
 # OWASP Top 10:2025 A08 Software or Data Integrity Failures
 # fixed version, shown on screen.
-# Snippet, not a complete program.
+# Snippet, not a complete program. The video shortens
+# the SHA to fit the window; this is the full one.
 
 steps:
   # A tag is a pointer. It can be moved.
   - uses: actions/checkout@v4
 
   # A commit SHA can't be.
-  - uses: actions/checkout@11bd7190…9c9af683  # v4.2.2
+  - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683  # v4.2.2
